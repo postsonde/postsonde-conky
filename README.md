@@ -1,4 +1,4 @@
-# 🛰️ Postsonde 📡 Conky 📊 & 🦾 To-Do Suite on MX Linux KDE.
+# 🛰️ Postsonde 📡 Conky 📊  on MX Linux KDE.
 
 > **⚡ RAW INTERFACE // postsonde**  
 > Automated, multi-theme dual-widget **Conky** desktop setup on **MX Linux KDE** for **Debian, MX Linux, and Ubuntu** (optimized for KDE Plasma) with live system metrics, USB/Bluetooth monitoring, and an interactive To-Do widget.
