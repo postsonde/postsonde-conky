@@ -77,23 +77,35 @@ OPTIONS:
 ```
 
 ### Examples
+* **Switch to the Nord theme and ping `1.1.1.1`:**
 
 ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
 ![Shell](https://img.shields.io/badge/Shell-50FA7B)
 
-* **Switch to the Nord theme and ping `1.1.1.1`:**
   ```bash
   postsonde-conky -t nord -p 1.1.1.1
   ```
 * **Restart both widgets immediately:**
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
   ```bash
   postsonde-conky --restart
   ```
 * **Check current status and active settings:**
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
   ```bash
   postsonde-conky --status
   ```
 * **Cleanly uninstall everything (optionally keeping your To-Do list):**
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
   ```bash
   postsonde-conky --uninstall
   ```
