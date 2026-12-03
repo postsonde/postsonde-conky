@@ -23,16 +23,28 @@
 ## 🚀 Quick Start
 
 ### Option A: One-Liner (Interactive Setup)
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/postsonde/main/postsonde-conky.sh)
 ```
 
 ### Option B: Unattended Install (System Language + Dracula Theme)
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 ```bash
 curl -fsSL https://raw.githubusercontent.com/postsonde/main/postsonde-conky.sh | bash -s -- --auto
 ```
 
 ### Option C: Clone & Run Locally
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 ```bash
 git clone https://github.com/postsonde/postsonde-conky
 cd postsonde-conky
@@ -45,6 +57,9 @@ chmod +x postsonde-conky.sh
 ## 🛠️ CLI Options & Live Control Panel
 
 Once installed, run **`postsonde-conky`** from any directory to open the interactive control panel, or use direct flags:
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
 
 ```text
 USAGE: postsonde-conky [OPTION]
@@ -62,6 +77,10 @@ OPTIONS:
 ```
 
 ### Examples
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 * **Switch to the Nord theme and ping `1.1.1.1`:**
   ```bash
   postsonde-conky -t nord -p 1.1.1.1
